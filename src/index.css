@@ -1,3 +1,2 @@
 @import 'tailwindcss';
-@import '@sos/shared/styles.css';
-@source '../../shared/src';
+@import './shared/styles.css';

@@ -1,5 +1,5 @@
 import React from 'react';
-import { useApi } from '@sos/shared';
+import { useApi } from '../shared';
 
 type Pair = { className: string; section: string; subjects: string[] };
 const keyOf = (pair: Pair) => `${pair.className} - ${pair.section}`;

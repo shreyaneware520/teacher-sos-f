@@ -1,6 +1,6 @@
 import React from 'react';
 import { Camera } from 'lucide-react';
-import { Banner, Button, Card, Dialog, Empty, Field, fileUrl, Input, LiveCamera, Loaded, MapPoint, PageHeader, Photo, save, schoolDay, Shot, showTime, useAction, useApi, useAuth } from '@sos/shared';
+import { Banner, Button, Card, Dialog, Empty, Field, fileUrl, Input, LiveCamera, Loaded, MapPoint, PageHeader, Photo, save, schoolDay, Shot, showTime, useAction, useApi, useAuth } from '../shared';
 
 export function CampusPhotos() {
   const { user } = useAuth();

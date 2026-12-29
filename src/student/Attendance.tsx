@@ -1,6 +1,6 @@
 import React from 'react';
-import { attendanceColumns, byMonth, Card, countStatus, DataTable, Loaded, PageHeader, showMonth, Stats, Tabs, useApi } from '@sos/shared';
-import { PercentLine, StatusBars } from '@sos/shared/charts';
+import { attendanceColumns, byMonth, Card, countStatus, DataTable, Loaded, PageHeader, showMonth, Stats, Tabs, useApi } from '../shared';
+import { PercentLine, StatusBars } from '../shared/charts';
 
 export default function Attendance() {
   const query = useApi('/student/attendance');

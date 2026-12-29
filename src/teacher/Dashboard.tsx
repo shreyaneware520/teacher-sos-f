@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { AttendancePhotoRow, Banner, Card, Empty, Loaded, NoticeCard, PageHeader, shortDay, showDate, Stats, today, useApi, weekday } from '@sos/shared';
+import { AttendancePhotoRow, Banner, Card, Empty, Loaded, NoticeCard, PageHeader, shortDay, showDate, Stats, today, useApi, weekday } from '../shared';
 import { PeriodList } from '../DayTimetable';
 import { dayState } from './SelfService';
 

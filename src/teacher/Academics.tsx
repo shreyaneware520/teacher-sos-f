@@ -1,6 +1,6 @@
 import React from 'react';
 import { Plus } from 'lucide-react';
-import { AssignmentList, Banner, Button, Dialog, Field, Input, Loaded, PageHeader, save, Select, TextArea, today, useAction, useApi } from '@sos/shared';
+import { AssignmentList, Banner, Button, Dialog, Field, Input, Loaded, PageHeader, save, Select, TextArea, today, useAction, useApi } from '../shared';
 import { NO_CLASSES, useClasses } from './useClasses';
 
 function AssignmentForm({ onClose }: { onClose: () => void }) {

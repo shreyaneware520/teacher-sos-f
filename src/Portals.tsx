@@ -1,7 +1,7 @@
 import React from 'react';
 import { BookOpen, ChevronRight, GraduationCap } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { Brand, schoolCampus } from '@sos/shared';
+import { Brand, schoolCampus } from './shared';
 
 const portals = [
   { to: '/teacher/login', icon: BookOpen, title: 'I am a teacher', detail: 'Attendance, classes, marks and leave', badge: 'Staff & Faculty' },

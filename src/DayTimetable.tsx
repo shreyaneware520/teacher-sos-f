@@ -1,5 +1,5 @@
 import React from 'react';
-import { Badge, Card, currentDay, DAYS, Empty, Loaded, Tabs, useApi } from '@sos/shared';
+import { Badge, Card, currentDay, DAYS, Empty, Loaded, Tabs, useApi } from './shared';
 
 /** One school day. `ownId` marks the periods a teacher covers for someone else. */
 export function PeriodList({ slots, ownId }: { slots: any[]; ownId?: string }) {

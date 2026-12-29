@@ -1,7 +1,7 @@
 import React from 'react';
 import { BookOpen, Camera, CalendarCheck, CalendarDays, CalendarOff, ClipboardCheck, ClipboardList, GraduationCap, Images, LayoutDashboard, Megaphone, PartyPopper, Trophy, UserRound, Users } from 'lucide-react';
 import { Link, Navigate, Route, Routes } from 'react-router-dom';
-import { LoginPage, NavGroup, NoticeBoard, RequireRole, Shell, useAuth } from '@sos/shared';
+import { LoginPage, NavGroup, NoticeBoard, RequireRole, Shell, useAuth } from './shared';
 import { Portals } from './Portals';
 import * as Student from './student/pages';
 import { Academics } from './teacher/Academics';

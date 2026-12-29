@@ -1,5 +1,5 @@
 import React from 'react';
-import { Badge, Card, countStatus, DataTable, Field, Input, Loaded, PageHeader, Select, showDate, StatusBadge, Tabs, today, useApi } from '@sos/shared';
+import { Badge, Card, countStatus, DataTable, Field, Input, Loaded, PageHeader, Select, showDate, StatusBadge, Tabs, today, useApi } from '../shared';
 import { NO_CLASSES, useClasses } from './useClasses';
 
 export function StudentRecords() {

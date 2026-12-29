@@ -1,6 +1,6 @@
 import React from 'react';
 import { Camera } from 'lucide-react';
-import { ApiError, AttendancePhotoRow, Banner, Button, Card, Details, Dialog, Empty, LiveCamera, Loaded, MapPoint, notifyDataChanged, PageHeader, save, schoolDay, Shot, showDate, showDateTime, showTime, StatusBadge, today, useAction, useApi, useAuth } from '@sos/shared';
+import { ApiError, AttendancePhotoRow, Banner, Button, Card, Details, Dialog, Empty, LiveCamera, Loaded, MapPoint, notifyDataChanged, PageHeader, save, schoolDay, Shot, showDate, showDateTime, showTime, StatusBadge, today, useAction, useApi, useAuth } from '../shared';
 
 /** What the teacher can do next today. Only photo check-ins count, as in the mobile app. */
 export function dayState(status?: { events: any[] }) {

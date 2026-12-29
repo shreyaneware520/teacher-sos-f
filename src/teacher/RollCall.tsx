@@ -1,5 +1,5 @@
 import React from 'react';
-import { Banner, Button, Card, Empty, Field, Input, Loaded, PageHeader, save, Select, showDate, today, useAction, useApi } from '@sos/shared';
+import { Banner, Button, Card, Empty, Field, Input, Loaded, PageHeader, save, Select, showDate, today, useAction, useApi } from '../shared';
 import { NO_CLASSES, useClasses } from './useClasses';
 
 const PERIODS = ['1', '2', '3', '4', '5', '6'];

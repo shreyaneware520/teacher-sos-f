@@ -1,5 +1,5 @@
 import React from 'react';
-import { Banner, Button, Card, Field, Input, Loaded, PageHeader, ResultCard, save, Select, useAction, useApi } from '@sos/shared';
+import { Banner, Button, Card, Field, Input, Loaded, PageHeader, ResultCard, save, Select, useAction, useApi } from '../shared';
 import { NO_CLASSES, useClasses } from './useClasses';
 
 export function Results() {

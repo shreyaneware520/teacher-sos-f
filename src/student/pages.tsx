@@ -1,5 +1,5 @@
 import React from 'react';
-import { AssignmentList, Avatar, Card, ChangePassword, dayKey, Details, fileUrl, Loaded, PageHeader, Photo, ResultCard, showDate, Tabs, today, useApi } from '@sos/shared';
+import { AssignmentList, Avatar, Card, ChangePassword, dayKey, Details, fileUrl, Loaded, PageHeader, Photo, ResultCard, showDate, Tabs, today, useApi } from '../shared';
 import { DayTimetable } from '../DayTimetable';
 
 export function Assignments() {

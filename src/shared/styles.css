@@ -1,0 +1,50 @@
+/* Colours come from the mobile apps' theme.ts so both share one brand. */
+@theme {
+  --font-sans: 'Segoe UI', Roboto, 'Helvetica Neue', system-ui, sans-serif;
+  --color-brand: #004ac6;
+  --color-brand-bright: #2563eb;
+  --color-brand-soft: #dbe1ff;
+  --color-brand-ink: #00174b;
+  --color-page: #f5f7fc;
+  --color-tint: #eff4ff;
+  --color-ink: #0b1c30;
+  --color-muted: #4b5162;
+  --color-line: #dde1ec;
+  --color-navy: #14233a;
+  --color-navy-soft: #223553;
+  --color-good: #065f46;
+  --color-good-soft: #e3f8ee;
+  --color-bad: #991b1b;
+  --color-bad-soft: #fdeeee;
+  --color-warn: #8a4b08;
+  --color-warn-soft: #fff5dd;
+}
+
+@layer base {
+  html { color: var(--color-ink); background: var(--color-page); -webkit-text-size-adjust: 100%; overflow-x: clip; }
+  body { font-family: var(--font-sans); font-size: 0.9375rem; line-height: 1.5; overflow-x: clip; }
+  button, [role='button'], select, summary { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  :focus-visible { outline: 2px solid var(--color-brand-bright); outline-offset: 2px; }
+  ::placeholder { color: #8a90a2; }
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.35s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
+
+/* Printing a report leaves only the report. */
+@media print {
+  body { background: #fff; font-size: 11px; }
+  .no-print { display: none !important; }
+  .print-area { border: 0 !important; box-shadow: none !important; }
+}

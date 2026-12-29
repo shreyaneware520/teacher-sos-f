@@ -1,7 +1,7 @@
 import React from 'react';
 import { Trash2, UserPlus } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { Avatar, Banner, Button, Card, ChangePassword, ClassSectionManager, DataTable, Details, Dialog, Field, HolidayList, IconButton, Input, Loaded, PageHeader, save, SearchBox, Select, showDate, StatusBadge, TextArea, today, useAction, useApi, useConfirm, useDebounced } from '@sos/shared';
+import { Avatar, Banner, Button, Card, ChangePassword, ClassSectionManager, DataTable, Details, Dialog, Field, HolidayList, IconButton, Input, Loaded, PageHeader, save, SearchBox, Select, showDate, StatusBadge, TextArea, today, useAction, useApi, useConfirm, useDebounced } from '../shared';
 import { DayTimetable } from '../DayTimetable';
 import { NO_CLASSES, useClasses } from './useClasses';
 

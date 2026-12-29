@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
-import { Card, countStatus, dayKey, Empty, Loaded, NoticeCard, PageHeader, shortDay, showDate, Stats, today, useApi, weekday } from '@sos/shared';
-import { StatusDonut } from '@sos/shared/charts';
+import { Card, countStatus, dayKey, Empty, Loaded, NoticeCard, PageHeader, shortDay, showDate, Stats, today, useApi, weekday } from '../shared';
+import { StatusDonut } from '../shared/charts';
 import { PeriodList } from '../DayTimetable';
 
 const more = 'text-sm font-medium text-brand hover:underline';
